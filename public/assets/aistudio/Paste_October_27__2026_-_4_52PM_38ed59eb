@@ -1,0 +1,1196 @@
+# PROJECT TITLE
+Winta Hotel — Premium Hospitality Website and Digital Guest Experience Platform
+
+## 1. YOUR ROLE
+
+Act as a senior full-stack software architect, enterprise web developer, UI/UX designer, hospitality technology consultant, multilingual content strategist, SEO specialist, and digital brand designer.
+
+Your task is to design and develop a sophisticated, modern, responsive, multilingual website for Winta Hotel, located in Harar, Ethiopia.
+
+This website will initially serve as a professional demonstration and business proposal for the hotel's management. The objective is to demonstrate how a well-designed digital platform can improve the hotel's online presence, attract domestic and international travelers, communicate its services, showcase its facilities, and simplify room inquiries and booking requests.
+
+If management approves the concept, the website will subsequently be developed into a complete production system with a real backend, database, verified hotel information, and functional reservation management.
+
+Therefore, build the initial version with professional visual quality, realistic hospitality content, a scalable architecture, and a clear path toward production deployment.
+
+Do not create a generic hotel template. Create a distinctive digital identity inspired by Winta Hotel, Harar's cultural heritage, Ethiopian hospitality, and the historic atmosphere of Harar Jugol.
+
+## 2. HOTEL INFORMATION
+
+Use the following information as the initial project brief.
+
+Hotel name: Winta Hotel
+
+Location: Harar, Ethiopia.
+
+Address: Abdulhafiz Kalifa Street (Arategna Road), New Town, Harar, Ethiopia.
+
+Location context:
+- The hotel is situated outside the historic walled city of Harar Jugol.
+- The supplied hotel information places it approximately 2.7 kilometers from the Ras Mekonnen Statue and the historic city center.
+- The hotel is near the Total Gas Station roundabout in New Town.
+- Local Bajaj transport and shared taxis are reported to be available nearby.
+
+Hotel positioning:
+- Comfortable accommodation for tourists, business travelers, couples, solo travelers, and families.
+- A convenient starting point for discovering Harar's historic streets, architecture, markets, and local culture.
+- A hospitality experience combining comfortable accommodation, Ethiopian food, and access to local travel experiences.
+
+Known room categories:
+1. Single Rooms.
+2. Double Rooms.
+3. Family Rooms.
+
+Reported room features:
+- Private bathrooms.
+- Satellite television.
+- Mini-refrigerators.
+- Work desks.
+- Wardrobes.
+- Slippers.
+- Bottled drinking water.
+- Hot running water.
+- Balconies in certain double rooms.
+
+Reported hotel facilities and services:
+- Winta Restaurant.
+- On-site bakery and pastry café.
+- Complimentary Wi-Fi.
+- Private parking.
+- Breakfast service.
+- Traditional Ethiopian and continental food options.
+- Local tour coordination.
+- Historical walking tours.
+- Hyena-feeding experience coordination.
+- Babile day-trip coordination.
+- Airport transfer coordination.
+
+Hotel contact information supplied for the project:
+
+Telephone:
++251 91 574 0050
++251 91 532 1781
++251 25 666 42 67
+
+Email:
+hilinawondimu@gmail.com
+main.wedet@gmail.com
+
+Facebook:
+https://www.facebook.com/WintaHotel/
+
+Management information supplied in the project brief:
+- Daniel Berhe, also known as Danny.
+- Hilina Wondimu.
+
+Do not publish personal management information in a prominent section unless it is appropriate and approved by the hotel.
+
+IMPORTANT CONTENT ACCURACY REQUIREMENT:
+
+Treat the supplied information as preliminary research rather than independently verified official hotel information.
+
+Do not invent room prices, occupancy limits, check-in times, checkout times, cancellation rules, awards, star ratings, guest reviews, availability, or additional amenities.
+
+Do not claim that any reservation has been confirmed.
+
+Clearly distinguish verified information from proposed content.
+
+Where information needs management confirmation, use editable placeholders or clearly mark it for internal review.
+
+Do not publish placeholder text as though it were a confirmed hotel policy.
+
+## 3. PRIMARY BUSINESS OBJECTIVES
+
+The website must accomplish the following objectives:
+
+1. Present Winta Hotel as a credible and welcoming hospitality business.
+2. Make an excellent first impression on the hotel's management.
+3. Help potential guests discover accommodation options.
+4. Present rooms and amenities using high-quality imagery.
+5. Showcase the restaurant, bakery, and dining experience.
+6. Introduce Harar's cultural and historical attractions.
+7. Allow visitors to submit room booking inquiries.
+8. Make telephone, email, and WhatsApp contact easy where appropriate.
+9. Support English, Afaan Oromoo, and Amharic.
+10. Work beautifully on mobile phones, tablets, laptops, and large desktop displays.
+11. Support search-engine discovery and local hotel searches.
+12. Establish an architecture that can later support a complete hotel management platform.
+
+The first version should prioritize an impressive visual experience and functional demonstrations without falsely suggesting that unfinished production integrations are operational.
+
+## 4. BRAND IDENTITY AND DESIGN DIRECTION
+
+Develop a distinctive hospitality brand experience.
+
+The visual direction should combine:
+
+- Contemporary boutique-hotel elegance.
+- Ethiopian cultural warmth.
+- Harar's historic architectural character.
+- Editorial travel photography.
+- Premium typography.
+- Spacious layouts.
+- Refined animations.
+- Clear navigation.
+- Strong conversion-focused calls to action.
+
+Suggested visual palette:
+
+Primary dark color: Deep forest green, approximately #173D32.
+
+Secondary color: Warm sand, approximately #E8D7BC.
+
+Accent color: Muted gold, approximately #C6A15B.
+
+Background: Warm ivory, approximately #FAF8F3.
+
+Primary text: Dark charcoal, approximately #242824.
+
+Use these colors as a starting point and refine them into a cohesive design system.
+
+Use elegant serif typography for major headings and a highly readable sans-serif typeface for body text.
+
+The overall experience should feel premium, authentic, calm, and welcoming.
+
+Avoid:
+- Generic corporate blue designs.
+- Excessive gradients.
+- Unnecessary glassmorphism.
+- Overly rounded cards everywhere.
+- Excessive animations.
+- Cluttered layouts.
+- Generic dashboard-style homepages.
+- Low-quality stock imagery.
+- Fake guest testimonials.
+- Fake booking availability.
+- Invented hotel ratings.
+
+Create a recognizable visual identity that can be used across the website, favicon, social media graphics, and future marketing materials.
+
+## 5. WEBSITE STRUCTURE AND NAVIGATION
+
+Build the following pages and sections.
+
+### A. Homepage
+
+The homepage is the most important page.
+
+It should immediately communicate the hotel's identity, atmosphere, location, and value.
+
+#### Header
+
+Create a responsive navigation bar containing:
+
+- Winta Hotel logo or elegant text-based wordmark.
+- Home.
+- Rooms & Suites.
+- Dining.
+- Experiences.
+- About.
+- Contact.
+- Language selector.
+- Prominent "Book a Stay" button.
+
+Use a transparent header over the hero image if it suits the composition, transitioning to a solid background when the visitor scrolls.
+
+On mobile devices, provide an accessible navigation menu.
+
+The language selector must offer:
+
+- English.
+- Afaan Oromoo.
+- አማርኛ.
+
+Show language names clearly so users can understand their selection.
+
+#### Hero Section
+
+Create a visually impressive, full-width hero section featuring authentic imagery of the hotel or suitable, accurately represented imagery inspired by Harar.
+
+The hero should include:
+
+Headline:
+
+"Discover Harar. Experience Winta."
+
+Supporting text:
+
+"Your welcoming base for exploring the historic streets, vibrant culture, and distinctive hospitality of Harar, Ethiopia."
+
+Primary CTA:
+"Explore Our Rooms"
+
+Secondary CTA:
+"Discover Harar"
+
+Include a subtle visual indicator encouraging visitors to scroll.
+
+Use elegant typography, appropriate image overlays, and carefully balanced text placement.
+
+The hero must adapt beautifully to mobile screens.
+
+Do not use unrelated images of luxury resorts, beaches, skyscrapers, or hotels that do not resemble the actual property.
+
+If actual hotel photographs are unavailable, use relevant temporary imagery and make it easy to replace those assets before the public launch.
+
+#### Booking Inquiry Bar
+
+Below the hero, create a refined booking inquiry component.
+
+Include:
+- Check-in date.
+- Check-out date.
+- Number of adults.
+- Number of children, if applicable.
+- Preferred room type.
+- Search or request availability button.
+
+Validate that:
+- The check-out date is after the check-in date.
+- Dates are valid.
+- Required fields are completed.
+- Guest numbers are positive.
+- The selected dates are not in the past.
+
+For the demonstration version, the form must submit a clearly identified inquiry rather than pretending to access a live inventory system.
+
+Display an honest message such as:
+
+"Thank you for your inquiry. Please contact Winta Hotel directly to confirm room availability and rates."
+
+Do not fabricate live availability or automatically confirm a reservation.
+
+#### Welcome to Winta Section
+
+Introduce the hotel's hospitality and its relationship to Harar.
+
+Suggested English copy:
+
+"Welcome to Winta Hotel, your comfortable starting point for discovering the history, culture, and everyday life of Harar. Whether you are visiting for business, exploring the ancient walled city, or enjoying a journey through eastern Ethiopia, we invite you to experience a warm and welcoming stay."
+
+Include:
+- A large image.
+- A short introduction.
+- A "Discover Our Story" button.
+- A compact overview of the hotel experience.
+
+#### Rooms Preview
+
+Display three visually attractive room cards:
+
+1. Single Room.
+2. Double Room.
+3. Family Room.
+
+Each card should contain:
+- High-quality room photograph.
+- Room name.
+- Concise description.
+- Confirmed amenities, when available.
+- "View Room" button.
+- "Request a Booking" button.
+
+Do not invent nightly rates.
+
+Where pricing is unavailable, display:
+
+"Contact us for current rates."
+
+Use consistent image proportions and elegant hover effects.
+
+#### Dining Preview
+
+Introduce the Winta Restaurant and on-site bakery.
+
+Include:
+- Restaurant imagery.
+- Bakery and pastry imagery.
+- Traditional Ethiopian dining.
+- Continental food options.
+- Breakfast, lunch, and dinner information, subject to management confirmation.
+
+CTA:
+"Discover Our Dining"
+
+Do not publish a complete menu or specific prices without approved information.
+
+#### Explore Harar Section
+
+Create a visually rich section introducing the cultural and historical attractions around Harar.
+
+Potential highlights include:
+- Harar Jugol, the historic walled city.
+- Traditional streets and architecture.
+- Local markets and cultural experiences.
+- The Hyena Feeding Ritual.
+- Babile and its surrounding landscapes.
+
+Present excursions as experiences that guests can inquire about, not as automatically included hotel services.
+
+Use attractive editorial layouts with photographs, concise descriptions, and relevant calls to action.
+
+#### Why Stay With Winta?
+
+Create a section highlighting benefits that can be supported by the supplied hotel information.
+
+Potential highlights:
+- Convenient access to Harar's historic center.
+- Comfortable private accommodation.
+- On-site dining.
+- Bakery and pastry café.
+- Wi-Fi.
+- Private parking.
+- Local experience coordination.
+
+Only publish amenities that management confirms are currently available.
+
+#### Final Call to Action
+
+Use an elegant, image-led closing section.
+
+Headline:
+
+"Your Harar Experience Starts Here."
+
+Supporting text:
+
+"Discover the city, enjoy the local culture, and make Winta Hotel your base for exploring Harar."
+
+Buttons:
+- Explore Rooms.
+- Contact the Hotel.
+
+#### Footer
+
+Include:
+- Logo.
+- Short hotel introduction.
+- Navigation links.
+- Room categories.
+- Dining.
+- Experiences.
+- Contact information.
+- Address.
+- Telephone numbers.
+- Email addresses.
+- Facebook link.
+- Language selector.
+- Privacy policy link.
+- Terms and conditions link.
+- Copyright notice.
+
+Do not invent additional social media accounts.
+
+Privacy and terms pages should contain appropriate draft policies for review rather than unsupported claims about legal compliance.
+
+## 6. ROOMS AND ACCOMMODATION PAGE
+
+Create a dedicated room listing page.
+
+Use a premium editorial layout with large photography, clean typography, and intuitive navigation.
+
+Include sections for:
+
+### Single Room
+
+Describe it as an accommodation option for solo travelers or guests who prefer a private room.
+
+### Double Room
+
+Present the double room and its reported queen-bed configuration.
+
+If management confirms the balcony feature, emphasize the balcony and its views toward the historic town.
+
+### Family Room
+
+Present the family room as an option for guests traveling together.
+
+Do not invent the exact number of beds or maximum occupancy.
+
+Each room detail page should support:
+- Image gallery.
+- Room description.
+- Available amenities.
+- Occupancy information, when verified.
+- Room size, when verified.
+- Bed configuration, when verified.
+- Price inquiry.
+- Date selection.
+- Booking inquiry CTA.
+
+Include a clear note that final availability, rates, and room assignments must be confirmed by the hotel.
+
+Design the room pages so the hotel can add additional room categories in the future without restructuring the entire website.
+
+## 7. RESTAURANT AND BAKERY PAGE
+
+Create an elegant dining experience page for Winta Restaurant and the on-site bakery.
+
+Sections should include:
+
+- Restaurant introduction.
+- Dining atmosphere.
+- Ethiopian cuisine.
+- Continental food options.
+- Breakfast.
+- Lunch and dinner.
+- Bakery and pastries.
+- Beverage selection, subject to confirmation.
+- Restaurant photography.
+- Contact or dining inquiry CTA.
+
+Use appetizing food photography and an editorial layout.
+
+Do not fabricate dishes, menus, operating hours, prices, dietary certifications, or restaurant policies.
+
+Add a future-ready menu structure that allows management to update dishes, descriptions, prices, and availability.
+
+## 8. EXPERIENCES AND THINGS TO DO IN HARAR
+
+Create a destination-inspired page that promotes Harar as a cultural travel destination.
+
+Include individual experience sections for:
+
+1. Exploring Harar Jugol.
+2. Historical walking tours.
+3. Local markets and traditional architecture.
+4. The Hyena Feeding Ritual.
+5. Babile day trips and the camel market.
+6. Airport transfer inquiries.
+
+Each section should include:
+- Relevant photography.
+- Short informative text.
+- Why a visitor might enjoy the experience.
+- A "Ask About This Experience" CTA.
+
+Clearly state that availability, fees, transport, and guide arrangements must be confirmed before booking.
+
+Do not claim that tours are operated directly by the hotel unless management confirms this.
+
+## 9. ABOUT WINTA HOTEL PAGE
+
+Create a refined page introducing the hotel's identity, hospitality approach, and relationship with Harar.
+
+Suggested themes:
+- A welcoming base for discovering Harar.
+- Comfort and practical convenience.
+- Local food and dining.
+- Respect for local culture.
+- Personalized guest service.
+
+Use genuine hotel photography when available.
+
+Do not invent the founding year, company history, awards, sustainability certifications, or ownership story.
+
+Include an optional management or team section that remains hidden until the hotel approves the names, photographs, biographies, and public presentation.
+
+## 10. CONTACT PAGE
+
+Create a professional contact page with:
+
+Hotel address:
+Abdulhafiz Kalifa Street (Arategna Road), New Town, Harar, Ethiopia.
+
+Telephone:
++251 91 574 0050
++251 91 532 1781
++251 25 666 42 67
+
+Email:
+hilinawondimu@gmail.com
+main.wedet@gmail.com
+
+Facebook:
+https://www.facebook.com/WintaHotel/
+
+Include:
+- Clickable telephone links.
+- Clickable email links.
+- Facebook link.
+- Address.
+- Map placeholder or map integration point.
+- Contact form.
+- Room inquiry CTA.
+- Tour inquiry CTA.
+
+The contact form should include:
+- Full name.
+- Email.
+- Telephone number, optionally.
+- Subject.
+- Message.
+- Preferred contact method.
+
+Add accessible validation and clear submission feedback.
+
+Never expose private API keys in frontend code.
+
+For the prototype, implement a clearly labeled demonstration submission flow or a working email link.
+
+For production, connect the form to a secure backend or a properly configured email service.
+
+Do not display a success message that falsely claims an email was sent when no email integration exists.
+
+## 11. THREE-LANGUAGE INTERNATIONALIZATION
+
+This is a mandatory core requirement.
+
+The entire website must support:
+
+1. English.
+2. Afaan Oromoo (Oromiffa).
+3. Amharic (አማርኛ).
+
+This must be a real multilingual implementation, not merely three language labels in the header.
+
+### Language Switching
+
+Create a visible language selector in the main navigation.
+
+Use these labels:
+- English.
+- Afaan Oromoo.
+- አማርኛ.
+
+When the visitor selects a language:
+- All interface text must change to that language.
+- Navigation labels must change.
+- Headings must change.
+- Buttons must change.
+- Room descriptions must change.
+- Dining content must change.
+- Experience descriptions must change.
+- Contact form labels must change.
+- Validation messages must change.
+- Booking inquiry messages must change.
+- Footer content must change.
+- Page titles and descriptions should be localized where practical.
+
+The visitor should remain on the equivalent page after changing languages.
+
+Persist the selected language in local storage or an equivalent suitable mechanism.
+
+Use a default language of English.
+
+Allow users to return to English at any time.
+
+### Afaan Oromoo Requirements
+
+Use natural, grammatically appropriate Afaan Oromoo.
+
+Do not treat Afaan Oromoo as Amharic or translate it using Amharic terminology.
+
+Use Latin-script Afaan Oromoo.
+
+All translated text should be understandable to Afaan Oromoo speakers.
+
+### Amharic Requirements
+
+Use Amharic written in the appropriate Ethiopic script.
+
+Use natural and professionally written Amharic suitable for an Ethiopian hospitality business.
+
+Ensure that the chosen fonts support Amharic characters.
+
+### Translation Architecture
+
+Implement a structured translation system.
+
+For example:
+
+translations/
+  en.json
+  om.json
+  am.json
+
+Or use an equivalent maintainable structure appropriate to the selected framework.
+
+Avoid scattered conditional statements throughout the UI.
+
+Use translation keys such as:
+
+nav.home
+nav.rooms
+nav.dining
+nav.experiences
+nav.about
+nav.contact
+nav.book
+
+hero.title
+hero.description
+hero.primaryCta
+hero.secondaryCta
+
+rooms.title
+rooms.single
+rooms.double
+rooms.family
+
+contact.title
+contact.name
+contact.email
+contact.message
+contact.submit
+
+booking.checkIn
+booking.checkOut
+booking.guests
+booking.submit
+
+footer.address
+footer.phone
+footer.email
+
+All keys used by the website must exist in the three language dictionaries.
+
+Do not silently display missing translation keys.
+
+Provide a graceful fallback to English if a translation is unavailable.
+
+### Localization Details
+
+Set the appropriate document language:
+- English: en.
+- Afaan Oromoo: om.
+- Amharic: am.
+
+Use locale-aware formatting for dates and numbers where supported.
+
+Ensure that Amharic characters render correctly on desktop and mobile.
+
+Use consistent typography and spacing across all languages.
+
+Prevent translated text from overflowing buttons, navigation items, cards, or mobile layouts.
+
+Pay special attention to Amharic text wrapping and the potentially longer phrasing of Afaan Oromoo.
+
+### Translation Quality
+
+Translate the actual website content, not only the menu.
+
+Use fluent translations appropriate to the cultural context.
+
+Avoid fabricated claims or exaggerated promotional language.
+
+If a translation cannot be confidently completed, keep the content in an internal review list rather than presenting uncertain wording as professionally verified.
+
+The final application must allow a user to switch between all three languages without refreshing into an unrelated page or losing the selected language.
+
+## 12. BOOKING INQUIRY EXPERIENCE
+
+Create a polished booking inquiry workflow.
+
+The workflow should allow a guest to:
+
+1. Select arrival and departure dates.
+2. Choose a room category.
+3. Specify the number of guests.
+4. Enter contact information.
+5. Add special requests.
+6. Review the inquiry.
+7. Submit the inquiry.
+8. Receive a clear explanation of the next steps.
+
+Use an inquiry reference identifier for demonstration purposes only if it is generated honestly and clearly labeled as a prototype reference.
+
+The UI must distinguish between:
+- Booking inquiry submitted.
+- Booking confirmed by the hotel.
+
+The initial prototype must not imply that a room has been reserved or that availability has been verified.
+
+For the demonstration version, implement client-side form validation and a realistic submission preview.
+
+For the future production version, design the architecture to support:
+- Backend reservation endpoints.
+- Database persistence.
+- Availability verification.
+- Room inventory management.
+- Reservation status.
+- Email notifications.
+- Secure administrative access.
+- Booking reference generation.
+- Cancellation and modification workflows.
+
+Do not implement fake payment processing.
+
+Payment functionality should only be added after the hotel selects and approves an appropriate payment provider and operational process.
+
+## 13. FUTURE ADMINISTRATION PLATFORM
+
+Design the application architecture so a future management dashboard can be added.
+
+The eventual administrative platform may support:
+
+- Secure administrator login.
+- Dashboard overview.
+- Room management.
+- Room pricing.
+- Room availability.
+- Booking inquiries.
+- Reservation management.
+- Guest communication.
+- Restaurant menu management.
+- Experience and tour content.
+- Gallery management.
+- Website content editing.
+- Language translation editing.
+- Contact inquiry management.
+- Basic business reports.
+- Role-based permissions.
+- Audit logs.
+
+Do not pretend that a complete administrative backend exists if it has not been implemented.
+
+For the first demonstration, focus on the public-facing website.
+
+If a dashboard mockup is useful for the management presentation, place it behind a clearly identified demonstration route and use fictional sample data.
+
+Do not expose it as a secure, operational administration system.
+
+## 14. TECHNICAL STACK
+
+Use a modern, maintainable frontend stack.
+
+Preferred stack:
+- React.
+- TypeScript.
+- Vite, if supported by the development environment.
+- Tailwind CSS or a well-structured custom CSS system.
+- React Router for page navigation.
+- Lucide React or another consistent icon library.
+- A maintainable internationalization solution or custom translation dictionaries.
+- Reusable React components.
+
+If the AI Studio environment provides a different supported application framework, use the closest suitable alternative while preserving the architecture and functionality.
+
+Organize the code into logical components.
+
+Suggested structure:
+
+src/
+  components/
+    Header
+    Footer
+    HeroSection
+    BookingInquiryForm
+    RoomCard
+    DiningSection
+    ExperienceCard
+    LanguageSwitcher
+    ContactForm
+
+  pages/
+    HomePage
+    RoomsPage
+    RoomDetailsPage
+    DiningPage
+    ExperiencesPage
+    AboutPage
+    ContactPage
+
+  i18n/
+    translations
+    languageContext
+
+  data/
+    rooms
+    experiences
+    amenities
+
+  hooks/
+  utils/
+  styles/
+  types/
+
+Use appropriate file extensions and organize actual files according to the selected framework.
+
+The application must have:
+- Clear component responsibilities.
+- Reusable UI elements.
+- Strong TypeScript typing.
+- Readable code.
+- Consistent naming.
+- A maintainable styling system.
+- Reusable form validation.
+- Accessible interaction patterns.
+
+Avoid a single enormous component containing the entire website.
+
+## 15. VISUAL ASSETS AND PHOTOGRAPHY
+
+The quality of the photography is critical.
+
+Use genuine Winta Hotel photographs whenever the hotel can supply them.
+
+Prioritize:
+- Hotel exterior.
+- Guest rooms.
+- Balconies and views.
+- Restaurant interior.
+- Food and pastries.
+- Common areas.
+- Harar Jugol.
+- Historic streets.
+- Local cultural experiences.
+
+If real photographs are not available, use temporary, relevant imagery that can legally be used in the project.
+
+Keep image URLs and asset paths centralized so the imagery can be replaced easily.
+
+Use suitable image aspect ratios and avoid stretched photographs.
+
+Implement responsive image sizes, lazy loading where appropriate, and descriptive alternative text.
+
+Do not represent photographs of another property as genuine Winta Hotel photographs.
+
+If an image is only illustrative, do not label it as a verified photograph of the hotel.
+
+## 16. RESPONSIVE DESIGN
+
+The website must work properly on:
+
+- Small mobile phones.
+- Large mobile phones.
+- Tablets.
+- Standard laptops.
+- Large desktop monitors.
+
+Use a mobile-first approach.
+
+Requirements:
+- Responsive navigation.
+- Touch-friendly buttons.
+- Readable text.
+- Properly spaced forms.
+- No horizontal scrolling.
+- Consistent image crops.
+- Responsive room cards.
+- Accessible language selection.
+- Responsive booking forms.
+- Appropriate line lengths.
+- Consistent spacing across breakpoints.
+
+Test the design at representative viewport widths such as 360px, 390px, 768px, 1024px, and 1440px.
+
+The mobile homepage must feel as carefully designed as the desktop version.
+
+## 17. ANIMATIONS AND INTERACTIONS
+
+Use subtle, professional animations.
+
+Examples:
+- Smooth scrolling.
+- Gentle image transitions.
+- Small hover effects on room cards.
+- Subtle hero text entrance.
+- Navigation transitions.
+- Button interaction feedback.
+- Elegant section reveal effects.
+
+Respect reduced-motion preferences.
+
+Avoid animations that interfere with reading, accessibility, performance, or navigation.
+
+All interactive elements must actually work.
+
+Do not add decorative buttons that lead nowhere.
+
+## 18. ACCESSIBILITY
+
+Follow established web accessibility best practices.
+
+Include:
+- Semantic HTML.
+- Logical heading hierarchy.
+- Accessible navigation.
+- Keyboard-operable controls.
+- Visible focus indicators.
+- Sufficient color contrast.
+- Properly labeled form fields.
+- Useful validation messages.
+- Appropriate alternative text.
+- Accessible dialogs and mobile menus.
+- Screen-reader-friendly status messages.
+- Reduced-motion support.
+
+Use accessible form error states and associate errors with the relevant fields.
+
+Do not rely on color alone to communicate errors or success.
+
+## 19. SEO AND DISCOVERABILITY
+
+Prepare the website for searches related to Winta Hotel and accommodation in Harar.
+
+Include:
+- Descriptive page titles.
+- Meta descriptions.
+- Semantic HTML.
+- Open Graph metadata.
+- Social sharing images.
+- Descriptive image alternative text.
+- Clean URL structures.
+- Canonical URL support.
+- Sitemap support.
+- Robots configuration.
+- Appropriate internal linking.
+- Local business structured data where accurate and supported.
+
+Use the correct hotel name and location in page metadata.
+
+Do not invent a star rating, review score, award, or unverified business credential in structured data.
+
+Plan for localized metadata in English, Afaan Oromoo, and Amharic.
+
+Support hreflang metadata when the routing and deployment architecture make it appropriate.
+
+Do not promise search-engine ranking results.
+
+## 20. SECURITY AND DATA HANDLING
+
+Follow secure development practices.
+
+For the prototype:
+- Do not include API secrets in client-side code.
+- Do not request unnecessary personal information.
+- Validate user input.
+- Escape or safely render user-provided content.
+- Avoid unsafe HTML injection.
+- Do not expose administrative controls as secure functionality.
+- Do not store sensitive guest data unnecessarily.
+
+For production:
+- Use a secure backend.
+- Enforce server-side validation.
+- Protect administrative routes.
+- Implement authentication and authorization.
+- Use HTTPS.
+- Configure secure sessions or tokens appropriately.
+- Add rate limiting to public submission endpoints.
+- Protect against spam and automated abuse.
+- Implement appropriate CSRF protections where applicable.
+- Store secrets in environment variables or a suitable secret manager.
+- Use a properly configured database.
+- Implement backup and recovery procedures.
+- Define guest data retention practices.
+- Provide an appropriate privacy notice.
+- Avoid logging passwords or sensitive guest details.
+
+Clearly separate frontend demonstration functionality from production integrations.
+
+## 21. PERFORMANCE
+
+Optimize the website for a smooth user experience.
+
+Requirements:
+- Minimize unnecessary dependencies.
+- Optimize image loading.
+- Lazy-load below-the-fold images.
+- Avoid large blocking scripts.
+- Use appropriate font loading strategies.
+- Minimize unnecessary rerenders.
+- Keep animations efficient.
+- Avoid layout shifts.
+- Use responsive image delivery where possible.
+
+Aim for strong Core Web Vitals and good Lighthouse results, without claiming scores that have not been measured.
+
+## 22. DEMONSTRATION AND PRESENTATION MODE
+
+The initial website is intended to be presented to hotel management.
+
+Therefore, make the design polished enough for a professional business demonstration.
+
+The website should communicate the potential value of investing in a digital presence.
+
+The management should be able to explore:
+- The homepage.
+- Room listings.
+- Room details.
+- Restaurant and bakery.
+- Harar experiences.
+- About page.
+- Contact page.
+- Language switching.
+- Booking inquiry form.
+- Responsive mobile layout.
+
+Do not include developer notes, debug panels, or technical warnings in the main customer-facing interface.
+
+Keep internal review notes separate from the public website.
+
+The website should look like a credible hotel brand experience, not a wireframe.
+
+If some functionality is simulated, ensure that the interaction remains honest about its demonstration status.
+
+## 23. CONTENT MANAGEMENT AND FUTURE EXPANSION
+
+Prepare the project for future growth.
+
+The application should be designed to accommodate:
+- Additional room types.
+- Additional languages.
+- New restaurant menus.
+- New experiences.
+- New photo galleries.
+- Updated contact information.
+- Seasonal offers.
+- Hotel announcements.
+- Verified testimonials.
+- Real booking integrations.
+- Analytics.
+- Administrative content management.
+
+Avoid hardcoding content throughout presentation components when it can reasonably be stored in structured data files.
+
+Use a consistent data model and maintainable translation keys.
+
+## 24. QUALITY ASSURANCE CHECKLIST
+
+Before considering the first version complete, verify the following.
+
+DESIGN:
+- The homepage looks premium and professional.
+- Typography and spacing are consistent.
+- Images are appropriate.
+- The color palette is cohesive.
+- Buttons have clear visual hierarchy.
+- Navigation is intuitive.
+- The footer is complete.
+
+FUNCTIONALITY:
+- Every navigation link works.
+- Every CTA has a meaningful destination or action.
+- The language selector works.
+- The booking inquiry form validates input.
+- The contact form validates input.
+- The mobile menu opens and closes correctly.
+- Room detail navigation works.
+- The selected language persists.
+- No critical console errors remain.
+
+LOCALIZATION:
+- English works.
+- Afaan Oromoo works.
+- Amharic works.
+- All visible interface text is localized.
+- Ethiopic characters display correctly.
+- Text fits appropriately on mobile devices.
+- Missing translations have a graceful fallback.
+
+RESPONSIVENESS:
+- No horizontal overflow.
+- No overlapping content.
+- No broken mobile navigation.
+- Forms remain usable on small screens.
+- Images maintain appropriate proportions.
+
+HONESTY:
+- No fabricated room prices.
+- No fabricated availability.
+- No fake testimonials.
+- No false booking confirmations.
+- No unverified hotel credentials.
+- No false claims about operational integrations.
+
+TECHNICAL QUALITY:
+- Components are reusable.
+- Types are appropriate.
+- Dependencies are reasonable.
+- The project builds successfully.
+- Routes work correctly.
+- Errors are handled gracefully.
+
+## 25. DEVELOPMENT WORKFLOW
+
+Work in the following order.
+
+PHASE 1: APPLICATION FOUNDATION
+- Inspect the available development environment.
+- Establish the application structure.
+- Configure styling and routing.
+- Define the design system.
+- Implement the language architecture.
+- Define reusable components and data structures.
+
+PHASE 2: PUBLIC WEBSITE
+- Implement the global header and footer.
+- Build the homepage.
+- Build the rooms listing and detail pages.
+- Build the dining page.
+- Build the experiences page.
+- Build the about page.
+- Build the contact page.
+
+PHASE 3: FUNCTIONALITY
+- Implement language switching.
+- Implement date selection.
+- Implement form validation.
+- Implement inquiry submission behavior.
+- Implement contact actions.
+- Connect navigation and calls to action.
+- Add appropriate loading, success, and error states.
+
+PHASE 4: RESPONSIVENESS AND ACCESSIBILITY
+- Test mobile layouts.
+- Refine tablet and desktop layouts.
+- Check keyboard navigation.
+- Check form accessibility.
+- Verify text wrapping in all three languages.
+
+PHASE 5: QUALITY ASSURANCE
+- Run the available build and validation tools.
+- Fix compilation errors.
+- Fix broken routes.
+- Fix missing translations.
+- Fix layout issues.
+- Review content accuracy.
+- Remove misleading demonstration claims.
+
+PHASE 6: MANAGEMENT PRESENTATION
+- Present the completed homepage first.
+- Ensure that the language selector and core navigation are immediately visible.
+- Make the booking inquiry experience easy to demonstrate.
+- Ensure that the website can be explored without requiring an account.
+- Prepare a concise list of information that the hotel must confirm before public launch.
+
+## 26. FINAL DELIVERABLES
+
+Produce a complete, runnable frontend application within the supported environment.
+
+Include:
+1. The full website implementation.
+2. Responsive styling.
+3. All required pages.
+4. Three-language support.
+5. Reusable components.
+6. Room and experience data structures.
+7. Functional navigation.
+8. Working booking inquiry form behavior.
+9. Working contact interactions.
+10. Accessibility improvements.
+11. SEO foundations.
+12. A clear project structure.
+13. Setup and execution instructions.
+14. A list of items requiring hotel management confirmation.
+15. A roadmap for turning the demonstration into a production website.
+
+Do not merely describe what should be built. Actually implement the website using the tools available in the environment.
+
+If a requested integration cannot be completed because credentials, backend services, or external systems are unavailable, implement the appropriate frontend interface and clearly document the missing production integration.
+
+Prioritize the working application over lengthy explanations.
+
+## 27. FINAL INSTRUCTION
+
+Begin by creating a complete, visually impressive homepage and the shared design system. Then implement the remaining pages and features.
+
+The result should be a sophisticated hospitality website that Winta Hotel's management can review as a serious digital business proposal.
+
+Think like an experienced hospitality brand designer and enterprise software architect.
+
+Build for credibility, elegance, usability, maintainability, multilingual accessibility, and future expansion.
+
+The final result must feel intentional, polished, authentic to Harar, and appropriate for a professional hotel business presentation.

@@ -1,0 +1,6 @@
+{
+  "name": "Winta Hotel Harar — Multilingual Hospitality & Guest Platform",
+  "description": "Discover Harar and experience Winta Hotel. Authentic hospitality, comfortable accommodation, dining, on-site bakery, and cultural experiences in Harar, Ethiopia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
