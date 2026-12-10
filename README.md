@@ -1,21 +1,37 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+Wintana Hotel — Digital Suite
 
-# Run and deploy your AI Studio app
+A modern web application and digital management platform designed for Wintana Hotel in Harar, Ethiopia. This system streamlines guest reservations, room showcases, dining services, and hotel operations into one unified online experience.
 
-This contains everything you need to run your app locally.
+Overview
 
-View your app in AI Studio: https://ai.studio/apps/824f94b2-726e-42ee-959a-642306928edb
+Located near Harar's historic walled city (Jugol), Wintana Hotel offers comfortable accommodations, an on-site restaurant and bakery, and personalized hospitality. This digital suite provides guests with a seamless online booking experience while giving hotel staff the tools needed to manage daily operations. [1] (https://www.facebook.com/WintaHotel/), [2] (https://www.ethiopiastays.com/stays/winta-hotel-harar?adults=2)
 
-## Run Locally
+Key Features
 
-**Prerequisites:**  Node.js
+• Room Showcase & Booking: Browse available room types (Standard Double, Twin, and Balcony Suites) with photos, amenities, and instant reservation requests.
+• Dining & Bakery Menu: Highlight the hotel's on-site restaurant, café, bakery, and traditional Ethiopian coffee ceremony offerings.
+• Local Attractions & Tour Guide: Dedicated information for guests exploring Harar Jugol, the Hyena Feeding, and the Babile Elephant Sanctuary.
+• Reservation & Guest Management: Admin dashboard for tracking bookings, room availability, check-ins, and guest inquiries.
+• Responsive Design: Accessible across desktop, tablet, and mobile devices.
+
+Getting Started
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
-# wintana_hotel
+Installation
+
+bash
+git clone https://github.com
+cd wintana_hotel
+npm install
+Use code with caution.
+
+Running Locally
+
+bash
+npm run dev
+Use code with caution.
+
+Contact & Location
+
+• Location: Arategna Road, Werwari Sefer, Harar, Ethiopia
+• Services: 24-Hour Front Desk, Restaurant & Bar, Room Service, Free Wi-Fi, On-Site Parking, and Airport Transfer Arrangements
